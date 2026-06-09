@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "bech32swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/zeugmaster/Bech32Swift.git",
+      "state" : {
+        "revision" : "09ec6c35a4fbeaac80e709e1808e8af7b8ef038b",
+        "version" : "1.0.1"
+      }
+    }
+  ],
+  "version" : 2
+}
